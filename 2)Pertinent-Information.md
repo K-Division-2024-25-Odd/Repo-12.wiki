@@ -23,10 +23,10 @@ DIY PROJECTS:
 
 
 COMPONENTS AND SUBCOMPONENTS
-
-
-
-
+ 
+![Screenshot 2024-10-28 235952](https://github.com/user-attachments/assets/1354564c-7dd8-49db-8b5c-3e28ce164a6e)
+![Screenshot 2024-10-29 000103](https://github.com/user-attachments/assets/bf0783fa-032e-42e0-ae64-720812e8cfe4)
+![Screenshot 2024-10-29 000033](https://github.com/user-attachments/assets/74a9dadd-e1c1-4677-b316-3ee2e2385fb5)
 
 
 
