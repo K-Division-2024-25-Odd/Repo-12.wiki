@@ -1,10 +1,10 @@
 PROJECT ON HUMANOID BOT
 
-* 1.Keerti . kallur (1102)
-* 2.Nandish . Bellad (1101)
-* 3.Prajwal . Rangannavar (1160)
-* 4.Pradeep . Powar (1106)
-* 5.Vidya . Navalagatti (1150) 
+* 1.Nandish Bellad     (1101)
+* 2.Keerti Kallur      (1102)
+* 3.Pradeep Pawar      (1105)
+* 4.Vidya Navalagatti  (1150)
+* 5.Prajwal Rangannavar(1160) 
 
 
 Need statement
