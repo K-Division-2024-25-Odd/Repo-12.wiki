@@ -11,3 +11,15 @@ Morphological chart:
 ![Morphological chart](https://github.com/user-attachments/assets/a2f426d1-4d43-437c-a389-08ed87e08470)
 
 Conceptual Design 1:
+![design 1](https://github.com/user-attachments/assets/e82a80c3-f762-4a08-a7c0-581b38375a11)
+
+Conceptual Design 2:
+![design2](https://github.com/user-attachments/assets/44c70c06-3df7-46ea-bf77-873488b02b39)
+
+Conceptual Design 3:
+![design3](https://github.com/user-attachments/assets/849b6116-5790-4f51-90b8-7b5db32acced)
+
+Conceptual Design 4:
+![design 4](https://github.com/user-attachments/assets/eae8a81f-7101-49ae-9109-7857af168494)
+ 
+
