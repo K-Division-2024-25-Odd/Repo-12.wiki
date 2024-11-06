@@ -27,5 +27,10 @@ Explanation of mechanism :
 * Why design idea 1 is preferred over the other design ideas?
 * The basic hand assist model is more feasible due to its simplicity and lower cost. With fewer components and straightforward servo-driven rubberized fingers, it's easier to build, maintain, and operate compared to more complex models. This model provides reliable assistance for basic tasks without needing advanced sensors ,making it ideal for elderly users who need a dependable, user friendly solution for daily activities.
 
+Justification for scores provided:
+![image](https://github.com/user-attachments/assets/2a97c805-e1c6-47b0-ae95-08d534fd09f8)
+
+
+
  
 
