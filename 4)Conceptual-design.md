@@ -21,5 +21,9 @@ Conceptual Design 3:
 
 Conceptual Design 4:
 ![design 4](https://github.com/user-attachments/assets/eae8a81f-7101-49ae-9109-7857af168494)
+
+Conceptual Design 5:
+![design 5](https://github.com/user-attachments/assets/62e9a548-ae66-4a76-9441-620d182ff844)
+
  
 
