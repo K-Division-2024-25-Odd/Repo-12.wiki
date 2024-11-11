@@ -1,6 +1,6 @@
-Weights assigned to prioritised Objectives:
+Weights assigned to prioritized Objectives:
 
-List of objectives:
+List of objectives :
 1) Safety
 2) Ease of use
 3) Portability
@@ -8,13 +8,29 @@ List of objectives:
 5) Cost
 
 Weightages assigned:
-![weightage](https://github.com/user-attachments/assets/1d504da6-6caf-4240-b2f9-39d7e9f366a4)
+| Objectives |weights|
+|---|---|
+| Safety| 9 | 
+| Ease of use| 7 |
+| Portability | 5 |
+| use of Standard parts| 6 | 
+| Cost | 6 |
 
-Pugh chart:
-![Pugh Chart](https://github.com/user-attachments/assets/7c57cd59-7bd5-4747-973d-5e3d9a4d1bf6)
+Pugh chart :
+| Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5|
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+|  safety | 9 | + | datum | - | 0 | + | 
+|  Ease of use | 7 | 0 | datum | - | - | - |
+|  Portability | 5 | - | datum | + | - | - |
+|  Use of standard parts| 6 | ++ | datum | + | + | - |
+|    Cost   | 6 | 0 |  datum | - | - | + | 
+|  score(+) |   | 21 | 0     | 11 | 6 | 15 |
+|  score(-) |   | 5 |  0     | 22 | 18 | 18 |
+| Total |    | 16 | 0 | -11 | -12 | -3 |
+
 
 Explanation of mechanism :
-1) Design idea 1: This model features a simple layout with rubberised fingers mounted onto a palm structure each finger includes small servo motors placed at finger joints, allowing bending and gripping movements the motors are linked to rubberised sections the palm base houses the actuaters and connects to the control unit. sensors are positioned at the finger tips 
+1) Design idea 1: This model features a simple layout with rubberized fingers mounted onto a palm structure each finger includes small servo motors placed at finger joints, allowing bending and gripping movements the motors are linked to rubberized sections the palm base houses the actuaters and connects to the control unit. sensors are positioned at the finger tips 
 
 2) Design idea 2 : each finger joint is controlled by individual servo motors, precisely aligned within the finger structure. A control module equipped with machine learning processor is embedded within the palm. the wrist section contains stabilization components  and connects to a compact battery unit 
 
