@@ -12,6 +12,8 @@
 * Users:
 * Designed to aid Elderly Persons. 
 * 
+
+
 |Sl. No.| Questions | Answers | Objective | Function | Constraints| 
 |-------|----------------|------------|-----------|---------|-------------|
 |01|How is the Bot Powered |Rechargeable Battery |Yes|--|--|
@@ -31,6 +33,8 @@
 |15|How is the bot controlled? |It is made from rubberized materials| Yes|--|--|
 
 
+
+
 |Sl no|  Functions from user perspective   |  Functions from designer perspective     |
 |-----|------------------------------------|------------------------------------------|
 |01| To secure pick up and hold items | Ensure the grip mechanism adopts to various objects|
@@ -40,6 +44,8 @@
 |05| Desire a simple way to communicate with the bot| Create an intuitive mobile app for control and feedback |  
 |06| Expect easy upkeep and troubleshooting | Plan for accessible components and clear instructions for repairs|  
 |07| Look for a lightweight bot for easy handling | Work to balance weight with functionality and durability|
+
+
 
 
 * Prepare a list of design objectives:
