@@ -44,9 +44,30 @@ Explanation of mechanism :
 * The basic hand assist model is more feasible due to its simplicity and lower cost. With fewer components and straightforward servo-driven rubberized fingers, it's easier to build, maintain, and operate compared to more complex models. This model provides reliable assistance for basic tasks without needing advanced sensors ,making it ideal for elderly users who need a dependable, user friendly solution for daily activities.
 
 Justification for scores provided:
-![image](https://github.com/user-attachments/assets/2a97c805-e1c6-47b0-ae95-08d534fd09f8)
-
-
-
- 
-
+| Design No | Objectives | Score | Justification for the score |
+|-----------|------------|-------|-----------|
+| 1  | safety |  +  |  3D printed materials |
+|    | Ease of use | 0 | Similar to datum |
+|    | Portability | - | Long size | 
+|    | Use of standard parts| ++ | Standardized parts used for body and gripping |  
+|    | Cost | 0 | Moderate |
+|  2 | Safety | datum | nil |
+|    | Ease of use | datum | nil |
+|    | Portability | datum | nil |
+|    | Use of standard parts| datum | nil |
+|    | Cost | datum | nil |
+|  3 | safety | - | Mechanical parts are riskier |  
+|    | Ease of use | - | Mechanical parts need maintenance |
+|    | Portability | + | Heavy but portable |
+|    | Use of standard parts| + | Durable |
+|    | Cost | - | Costly cause of standard products |
+| 4  | safety | 0 | Similar to datum |
+|    | Ease of use | - | Riskier than datum for complex parts |
+|    | Portability | - | Long size |
+|    | Use of standard parts| + | Standard products are used |
+|    | Cost | - | Cost increase due to standard parts |
+| 5  | Safety | + | Safer as there is no risk of tools |
+|    | Ease of use | - | Not easier for strong grips |
+|    | Portability | - | Long size |
+|    | Use of standard parts| - | No use of standard products |
+|    | Cost | + | Cheaper as there is no use of standard parts |
