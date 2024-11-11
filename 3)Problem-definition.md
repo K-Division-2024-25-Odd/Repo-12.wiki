@@ -14,8 +14,8 @@
 * 
 
 
-|Sl. No.| Questions | Answers | Objective | Function | Constraints| 
-|-------|----------------|------------|-----------|---------|-------------|
+|Sl No | Questions | Answers | Objective | Function | Constraints| 
+|--------|----------------|------------|-----------|---------|-------------|
 |01|How is the Bot Powered |Rechargeable Battery |Yes|--|--|
 |02|Is the bot mobile? |The prototype is stationary|--|--|Yes|
 |03|What materials are used in that hand mechanism?|Eco friendly materials, lightweight aluminium | Yes|--|--|
@@ -35,8 +35,8 @@
 
 
 
-|Sl no|  Functions from user perspective   |  Functions from designer perspective     |
-|-----|------------------------------------|------------------------------------------|
+|Sl no |  Functions from user perspective   |  Functions from designer perspective     |
+|------|------------------------------------|------------------------------------------|
 |01| To secure pick up and hold items | Ensure the grip mechanism adopts to various objects|
 |02| Expect the bot to intuitively replicate their hand movements | Implement sensors and algorithms for accurate movement translation| 
 |03| Steady holding of items to prevent accidents| Focus on balance and weight distribution to enhance safety|
