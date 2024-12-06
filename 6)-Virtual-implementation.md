@@ -45,6 +45,9 @@
 
 ![Screenshot 2024-12-06 070921](https://github.com/user-attachments/assets/4b13fa9c-e80d-443c-9c68-1fec8877bc21)
 
+![image](https://github.com/user-attachments/assets/2ddc72a7-eac7-4042-b695-11b446c657cd)
+
+
 ### Circuit diagram.
 
 ![Circuit](https://github.com/user-attachments/assets/c785f8bb-4fe0-4490-aa64-e1228bc684fe)
