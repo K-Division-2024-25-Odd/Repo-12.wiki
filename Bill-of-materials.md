@@ -14,7 +14,7 @@
 |12|Jumper Wire(m/F)|  |  |2 pack |
 |13|Flex Sensor|   |    | 5|
 |14|Gloves|     |Cloth      |  1|
-|15|Nut Bolts|4.4mm,2.61mm,3.20mm,1.6mm,4mm|    Iron Bolts   |(4.4)-1,(2.6)-1,(3.2)-1,(1.6)-2)|
+|15|Nut Bolts|4.4mm,2.61mm,3.20mm,1.6mm,4mm|    Iron Bolts   |(4.4)-1,(2.6)-1,(3.2)-1,(1.6)-2|
 |16|Braided Rubber|          |   Rubber   |     | 2 meters |
 |17|String/Braided Wire|      |    Steel |  2 Meters|
 |18|Screw Driver Wallet Set|        |       | 1|                   
