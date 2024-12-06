@@ -50,6 +50,11 @@
 
 ![WhatsApp Image 2024-11-29 at 09 53 46_162c0f0d](https://github.com/user-attachments/assets/1441befb-9e2a-480f-b2b3-1df72a242c9c)
 
+### Flow chart.
+
+![Screenshot (20)](https://github.com/user-attachments/assets/3b800746-6f74-4e1f-9c1c-53e44d188d4d)
+
+
 
 
 
