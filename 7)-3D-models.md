@@ -4,7 +4,7 @@
 ![Screenshot 2024-12-05 233303](https://github.com/user-attachments/assets/e3e3672e-e0e8-4c25-a3c9-88f4f3ea5d37)
 3) 
 ![Screenshot 2024-12-05 233347](https://github.com/user-attachments/assets/fef0b751-ec76-4580-b959-00f0f4e28d40)
-4)
+4)  Rod end bearing
 ![Screenshot 2024-12-05 233428](https://github.com/user-attachments/assets/58a2d778-0108-4ba4-9107-3ba1fb25f0d0)
 5) 
 ![Screenshot 2024-12-05 233456](https://github.com/user-attachments/assets/b3f93421-61ac-4d49-8302-135174c636be)
@@ -14,7 +14,7 @@
 ![Screenshot 2024-12-05 233601](https://github.com/user-attachments/assets/0f8f4a52-1b88-426e-a853-b8adeecba654)
 8)
 ![Screenshot 2024-12-05 234649](https://github.com/user-attachments/assets/a547927d-8567-4387-8775-6053e291f402)
-9)
+9) Wrist base
 ![Screenshot 2024-12-05 234931](https://github.com/user-attachments/assets/a040289f-0950-4409-b066-607da4922314)
 10)
 ![Screenshot 2024-12-05 235025](https://github.com/user-attachments/assets/22893010-20a6-4c65-ae7e-2179c5e31ea5)
