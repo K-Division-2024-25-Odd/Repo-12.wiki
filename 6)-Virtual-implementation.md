@@ -9,3 +9,30 @@
 ![Wrist base](https://github.com/user-attachments/assets/edb7fb95-23fa-4f95-bef2-ba9f68a70e80)
 ![Arm part](https://github.com/user-attachments/assets/53ffed25-3c1e-40fc-a9ff-5b0e8145bfcf)
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
+
+
+3D models
+1) Palm joint
+![Screenshot 2024-12-05 233206](https://github.com/user-attachments/assets/bb3542c1-3d59-4d77-8a8e-cae9c7c75ee4)
+2) 
+![Screenshot 2024-12-05 233303](https://github.com/user-attachments/assets/e3e3672e-e0e8-4c25-a3c9-88f4f3ea5d37)
+3) 
+![Screenshot 2024-12-05 233347](https://github.com/user-attachments/assets/fef0b751-ec76-4580-b959-00f0f4e28d40)
+4)  Rod end bearing
+![Screenshot 2024-12-05 233428](https://github.com/user-attachments/assets/58a2d778-0108-4ba4-9107-3ba1fb25f0d0)
+5) 
+![Screenshot 2024-12-05 233456](https://github.com/user-attachments/assets/b3f93421-61ac-4d49-8302-135174c636be)
+6)
+![Screenshot 2024-12-05 233523](https://github.com/user-attachments/assets/9a9109cf-1ead-41aa-b7fd-35a97a6053b9)
+7)
+![Screenshot 2024-12-05 233601](https://github.com/user-attachments/assets/0f8f4a52-1b88-426e-a853-b8adeecba654)
+8)
+![Screenshot 2024-12-05 234649](https://github.com/user-attachments/assets/a547927d-8567-4387-8775-6053e291f402)
+9) Wrist base
+![Screenshot 2024-12-05 234931](https://github.com/user-attachments/assets/a040289f-0950-4409-b066-607da4922314)
+10)
+![Screenshot 2024-12-05 235025](https://github.com/user-attachments/assets/22893010-20a6-4c65-ae7e-2179c5e31ea5)
+11)
+![Screenshot 2024-12-05 235125](https://github.com/user-attachments/assets/6889fe84-335d-44a9-98c6-22ffcf36eaad)
+12)
+![Screenshot 2024-12-05 235435](https://github.com/user-attachments/assets/85574fc7-b3ac-478c-92bc-41c41bcb35e9)
