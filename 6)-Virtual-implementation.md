@@ -14,9 +14,9 @@
 
 
 ### 3D models
-1) Palm joint
+1) FINGER FRME
 ![Screenshot 2024-12-05 233206](https://github.com/user-attachments/assets/bb3542c1-3d59-4d77-8a8e-cae9c7c75ee4)
-2) joint
+2) JOINT
 ![Screenshot 2024-12-05 233303](https://github.com/user-attachments/assets/e3e3672e-e0e8-4c25-a3c9-88f4f3ea5d37)
 3) FINGER BASE SUPPORT
 ![Screenshot 2024-12-05 233347](https://github.com/user-attachments/assets/fef0b751-ec76-4580-b959-00f0f4e28d40)
