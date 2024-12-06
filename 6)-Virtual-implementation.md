@@ -11,8 +11,6 @@
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
 ![Finger frame](https://github.com/user-attachments/assets/5ed63adc-083b-4e00-8511-9c0e00224293)
 ![gear](https://github.com/user-attachments/assets/ca88e4ad-0907-419d-832c-cd7e87bd1490)
-![WhatsApp Image 2024-12-06 at 09 38 51_8df29f95](https://github.com/user-attachments/assets/9d2f2478-00ee-45bb-aaca-c464ccc80228)
-
 
 
 ### 3D models
