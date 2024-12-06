@@ -6,7 +6,6 @@
 ![Link1](https://github.com/user-attachments/assets/3c667aff-14d5-461e-8c87-46fa31414fc9)
 ![Bolts](https://github.com/user-attachments/assets/3eb767ff-e3d9-48fe-96b7-a9c48c5f0f2e)
 ![Rotating part](https://github.com/user-attachments/assets/fe91fb1a-3c78-4785-8f8f-e6c241fbf023)
-![Wrist base](https://github.com/user-attachments/assets/edb7fb95-23fa-4f95-bef2-ba9f68a70e80)
 ![Arm part](https://github.com/user-attachments/assets/53ffed25-3c1e-40fc-a9ff-5b0e8145bfcf)
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
 ![Finger frame](https://github.com/user-attachments/assets/5ed63adc-083b-4e00-8511-9c0e00224293)
