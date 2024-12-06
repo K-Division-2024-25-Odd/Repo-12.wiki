@@ -3,13 +3,14 @@
 ![JOINT](https://github.com/user-attachments/assets/c3c390dd-bd25-41b8-a62d-e45c44bb1d06)
 ![Rod end bearing](https://github.com/user-attachments/assets/724cf231-44ef-4e18-a35d-cfe82bca4e4e)
 ![Link 3](https://github.com/user-attachments/assets/9d0ee48b-15d9-489a-a523-ef6853cb27eb)
-![Link2](https://github.com/user-attachments/assets/e7d69044-27e7-41cf-bdd5-e04126a6f188)
 ![Link1](https://github.com/user-attachments/assets/3c667aff-14d5-461e-8c87-46fa31414fc9)
 ![Bolts](https://github.com/user-attachments/assets/3eb767ff-e3d9-48fe-96b7-a9c48c5f0f2e)
 ![Rotating part](https://github.com/user-attachments/assets/fe91fb1a-3c78-4785-8f8f-e6c241fbf023)
 ![Wrist base](https://github.com/user-attachments/assets/edb7fb95-23fa-4f95-bef2-ba9f68a70e80)
 ![Arm part](https://github.com/user-attachments/assets/53ffed25-3c1e-40fc-a9ff-5b0e8145bfcf)
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
+![Finger frame](https://github.com/user-attachments/assets/5ed63adc-083b-4e00-8511-9c0e00224293)
+![gear](https://github.com/user-attachments/assets/ca88e4ad-0907-419d-832c-cd7e87bd1490)
 
 
 ### 3D models
@@ -44,9 +45,4 @@
 ![Screenshot 2024-12-06 071104](https://github.com/user-attachments/assets/e0255e16-2065-47b4-bc76-11d02a585da1)
 
 ![Screenshot 2024-12-06 070921](https://github.com/user-attachments/assets/4b13fa9c-e80d-443c-9c68-1fec8877bc21)
-
-
-### Circuit Diagram.
-
-![WhatsApp Image 2024-11-29 at 09 53 46_f93af990](https://github.com/user-attachments/assets/80e30cc6-b478-4207-a8d5-fa5bcf98a394)
 
