@@ -47,7 +47,8 @@
 
 ### Circuit diagram.
 
-![WhatsApp Image 2024-11-29 at 09 53 46_162c0f0d](https://github.com/user-attachments/assets/1441befb-9e2a-480f-b2b3-1df72a242c9c)
+![Circuit](https://github.com/user-attachments/assets/c785f8bb-4fe0-4490-aa64-e1228bc684fe)
+
 
 ### Flow chart.
 
