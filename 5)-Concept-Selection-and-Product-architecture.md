@@ -1,4 +1,4 @@
-Weights assigned to prioritized Objectives:
+### Weights assigned to prioritized Objectives:
 
 List of objectives :
 1) Safety
@@ -29,7 +29,7 @@ Pugh chart :
 | Total |    | 16 | 0 | -11 | -12 | -3 |
 
 
-Explanation of mechanism :
+### Explanation of mechanism :
 1) Design idea 1: This model features a simple layout with rubberized fingers mounted onto a palm structure each finger includes small servo motors placed at finger joints, allowing bending and gripping movements the motors are linked to rubberized sections the palm base houses the actuaters and connects to the control unit. sensors are positioned at the finger tips 
 
 2) Design idea 2 : each finger joint is controlled by individual servo motors, precisely aligned within the finger structure. A control module equipped with machine learning processor is embedded within the palm. the wrist section contains stabilization components  and connects to a compact battery unit 
@@ -43,7 +43,7 @@ Explanation of mechanism :
 * Why design idea 1 is preferred over the other design ideas?
 * The basic hand assist model is more feasible due to its simplicity and lower cost. With fewer components and straightforward servo-driven rubberized fingers, it's easier to build, maintain, and operate compared to more complex models. This model provides reliable assistance for basic tasks without needing advanced sensors ,making it ideal for elderly users who need a dependable, user friendly solution for daily activities.
 
-Justification for scores provided:
+### Justification for scores provided:
 | Design No | Objectives | Score | Justification for the score |
 |-----------|------------|-------|-----------|
 | 1  | safety |  +  |  3D printed materials |
