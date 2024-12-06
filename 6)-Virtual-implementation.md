@@ -1,3 +1,4 @@
+### 2D SKETCHES
 ![WhatsApp Image 2024-12-06 at 00 38 36_2410a3e3](https://github.com/user-attachments/assets/ac72242c-b8c9-4a49-9126-521411a10dbb)
 ![JOINT](https://github.com/user-attachments/assets/c3c390dd-bd25-41b8-a62d-e45c44bb1d06)
 ![Rod end bearing](https://github.com/user-attachments/assets/724cf231-44ef-4e18-a35d-cfe82bca4e4e)
@@ -11,7 +12,7 @@
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
 
 
-3D models
+### 3D models
 1) Palm joint
 ![Screenshot 2024-12-05 233206](https://github.com/user-attachments/assets/bb3542c1-3d59-4d77-8a8e-cae9c7c75ee4)
 2) 
@@ -38,7 +39,7 @@
 ![Screenshot 2024-12-05 235435](https://github.com/user-attachments/assets/85574fc7-b3ac-478c-92bc-41c41bcb35e9)
 
 
-Assembly
+### Assembly
 
 ![Screenshot 2024-12-06 071104](https://github.com/user-attachments/assets/e0255e16-2065-47b4-bc76-11d02a585da1)
 
