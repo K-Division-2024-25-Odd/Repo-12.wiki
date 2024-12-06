@@ -7,7 +7,7 @@ PROJECT ON HUMANOID BOT
 * 5.Prajwal Rangannavar(1160) 
 
 
-###Need statement
+### Need statement
 * Design a lightweight, elderly-safe Humanoid Bot that mimics user hand movements in real time to assist with daily tasks , powered by rechargeble battery, and developed within a cost-effective budget , with plans for future enhancement.
 
 
