@@ -52,7 +52,8 @@
 
 ### Flow chart.
 
-![Screenshot (22)](https://github.com/user-attachments/assets/720bf559-d668-49a6-bbab-1f9a0dbe9ca2)
+![Flow chart](https://github.com/user-attachments/assets/19d3deb8-82a8-4c80-9601-91daf8766cf6)
+
 
 
 
