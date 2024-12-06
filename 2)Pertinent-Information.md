@@ -1,4 +1,4 @@
-EXISTING SOLUTIONS FOR YOUR PROBLEMS
+### EXISTING SOLUTIONS FOR YOUR PROBLEMS
 1.  Wearable exoskeletons
 * Some companies develop wearable robotic suits that assist with lifting and gripping .
 ![WhatsApp Image 2024-10-27 at 17 23 54_e81f3994](https://github.com/user-attachments/assets/4c21b538-de12-4d1f-984a-2cc43faec2fa)
@@ -22,7 +22,7 @@ DIY PROJECTS:
 * https://www.youtube.com/watch?v=7k-KVP6ojrA
 
 
-COMPONENTS AND SUBCOMPONENTS
+### COMPONENTS AND SUBCOMPONENTS
  
 ![Screenshot 2024-10-28 235952](https://github.com/user-attachments/assets/1354564c-7dd8-49db-8b5c-3e28ce164a6e)
 ![Screenshot 2024-10-29 000103](https://github.com/user-attachments/assets/bf0783fa-032e-42e0-ae64-720812e8cfe4)
