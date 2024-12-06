@@ -45,3 +45,8 @@
 
 ![Screenshot 2024-12-06 070921](https://github.com/user-attachments/assets/4b13fa9c-e80d-443c-9c68-1fec8877bc21)
 
+
+### Circuit Diagram.
+
+![WhatsApp Image 2024-11-29 at 09 53 46_f93af990](https://github.com/user-attachments/assets/80e30cc6-b478-4207-a8d5-fa5bcf98a394)
+
