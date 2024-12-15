@@ -2,7 +2,6 @@
 1.  Wearable exoskeletons
 * Some companies develop wearable robotic suits that assist with lifting and gripping .
 ![WhatsApp Image 2024-10-27 at 17 23 54_e81f3994](https://github.com/user-attachments/assets/4c21b538-de12-4d1f-984a-2cc43faec2fa)
-
 2. Assistive gripping devices
 * Tools designed for elderly individual like the Reacher grabber.
 ![WhatsApp Image 2024-10-27 at 17 24 58_21626074](https://github.com/user-attachments/assets/25dbb9ae-0542-4562-9c93-233160c46e00)
