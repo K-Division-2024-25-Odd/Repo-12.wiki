@@ -20,23 +20,24 @@
 3) FINGER BASE SUPPORT
 ![Screenshot 2024-12-05 233347](https://github.com/user-attachments/assets/fef0b751-ec76-4580-b959-00f0f4e28d40)
 4)  Rod end bearing
-![Screenshot 2024-12-05 233428](https://github.com/user-attachments/assets/58a2d778-0108-4ba4-9107-3ba1fb25f0d0)
+![image](https://github.com/user-attachments/assets/3de8b997-9547-4e75-87e8-48ab031aa6d7)
 5) LINK 3
 ![image](https://github.com/user-attachments/assets/29b8ed72-81f5-41dc-801c-715e91d7c484)
 6) LINK 1
 ![Screenshot 2024-12-05 233523](https://github.com/user-attachments/assets/9a9109cf-1ead-41aa-b7fd-35a97a6053b9)
 7) HOUSING
-![Screenshot 2024-12-05 233601](https://github.com/user-attachments/assets/0f8f4a52-1b88-426e-a853-b8adeecba654)
+![image](https://github.com/user-attachments/assets/63e7061b-3f98-44f0-b269-e4f794048c73)
 8) ROTATING PART
-![Screenshot 2024-12-05 234649](https://github.com/user-attachments/assets/a547927d-8567-4387-8775-6053e291f402)
+![image](https://github.com/user-attachments/assets/54dd137d-75cb-490b-90b8-336a7ef0ffae)
 9) Wrist base
-![image](https://github.com/user-attachments/assets/8da0aa23-817d-4376-b8b8-6011aecce133)
+![image](https://github.com/user-attachments/assets/181d4bc6-f524-48b8-aa3d-73e14bad5f1c)
 10) ARM PART
 ![Screenshot 2024-12-05 235025](https://github.com/user-attachments/assets/22893010-20a6-4c65-ae7e-2179c5e31ea5)
 11) BELL CRANK
-![Screenshot 2024-12-05 235125](https://github.com/user-attachments/assets/6889fe84-335d-44a9-98c6-22ffcf36eaad)
+![image](https://github.com/user-attachments/assets/a3f31684-3eea-419f-b756-3f99b952b261)
 12) MIDDLE PHALYNX
-![Screenshot 2024-12-05 235435](https://github.com/user-attachments/assets/85574fc7-b3ac-478c-92bc-41c41bcb35e9)
+![image](https://github.com/user-attachments/assets/1673cd6b-1609-48bf-ae1f-ff83ce60d091)
+
 
 
 ### Assembly
