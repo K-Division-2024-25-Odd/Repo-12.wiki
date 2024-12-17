@@ -30,7 +30,7 @@
 8) ROTATING PART
 ![image](https://github.com/user-attachments/assets/54dd137d-75cb-490b-90b8-336a7ef0ffae)
 9) Wrist base
-![image](https://github.com/user-attachments/assets/181d4bc6-f524-48b8-aa3d-73e14bad5f1c)
+![image](https://github.com/user-attachments/assets/7a0e7abe-e692-4bb0-b24f-9df8d77d7e57)
 10) ARM PART
 ![Screenshot 2024-12-05 235025](https://github.com/user-attachments/assets/22893010-20a6-4c65-ae7e-2179c5e31ea5)
 11) BELL CRANK
