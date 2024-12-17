@@ -22,7 +22,7 @@
 4)  Rod end bearing
 ![Screenshot 2024-12-05 233428](https://github.com/user-attachments/assets/58a2d778-0108-4ba4-9107-3ba1fb25f0d0)
 5) LINK 3
-![Screenshot 2024-12-05 233456](https://github.com/user-attachments/assets/b3f93421-61ac-4d49-8302-135174c636be)
+![image](https://github.com/user-attachments/assets/29b8ed72-81f5-41dc-801c-715e91d7c484)
 6) LINK 1
 ![Screenshot 2024-12-05 233523](https://github.com/user-attachments/assets/9a9109cf-1ead-41aa-b7fd-35a97a6053b9)
 7) HOUSING
