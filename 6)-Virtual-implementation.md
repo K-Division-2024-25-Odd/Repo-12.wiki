@@ -42,11 +42,8 @@
 
 ### Assembly
 
-![Screenshot 2024-12-06 071104](https://github.com/user-attachments/assets/e0255e16-2065-47b4-bc76-11d02a585da1)
+![image](https://github.com/user-attachments/assets/4d124c3d-4a2d-48c9-b317-0d585c8e284b)
 
-![Screenshot 2024-12-06 070921](https://github.com/user-attachments/assets/4b13fa9c-e80d-443c-9c68-1fec8877bc21)
-
-![image](https://github.com/user-attachments/assets/2ddc72a7-eac7-4042-b695-11b446c657cd)
 
 
 ### Circuit diagram.
