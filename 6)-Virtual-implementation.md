@@ -5,7 +5,6 @@
 ![Link 3](https://github.com/user-attachments/assets/9d0ee48b-15d9-489a-a523-ef6853cb27eb)
 ![Link1](https://github.com/user-attachments/assets/3c667aff-14d5-461e-8c87-46fa31414fc9)
 ![Bolts](https://github.com/user-attachments/assets/3eb767ff-e3d9-48fe-96b7-a9c48c5f0f2e)
-![Rotating part](https://github.com/user-attachments/assets/fe91fb1a-3c78-4785-8f8f-e6c241fbf023)
 ![Bell crank](https://github.com/user-attachments/assets/d6b4522c-686c-4c1b-9d7a-8858b63cc44f)
 ![Finger frame](https://github.com/user-attachments/assets/5ed63adc-083b-4e00-8511-9c0e00224293)
 ![gear](https://github.com/user-attachments/assets/ca88e4ad-0907-419d-832c-cd7e87bd1490)
@@ -26,13 +25,11 @@
 ![Screenshot 2024-12-05 233523](https://github.com/user-attachments/assets/9a9109cf-1ead-41aa-b7fd-35a97a6053b9)
 7) HOUSING
 ![image](https://github.com/user-attachments/assets/63e7061b-3f98-44f0-b269-e4f794048c73)
-8) ROTATING PART
-![image](https://github.com/user-attachments/assets/54dd137d-75cb-490b-90b8-336a7ef0ffae)
-9) Wrist base
+8) Wrist base
 ![image](https://github.com/user-attachments/assets/7a0e7abe-e692-4bb0-b24f-9df8d77d7e57)
-10) BELL CRANK
+9) BELL CRANK
 ![image](https://github.com/user-attachments/assets/a3f31684-3eea-419f-b756-3f99b952b261)
-11) MIDDLE PHALYNX
+10) MIDDLE PHALYNX
 ![image](https://github.com/user-attachments/assets/1673cd6b-1609-48bf-ae1f-ff83ce60d091)
 
 
