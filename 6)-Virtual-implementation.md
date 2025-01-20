@@ -47,7 +47,8 @@
 
 ### Flow chart.
 
-![Flow chart](https://github.com/user-attachments/assets/19d3deb8-82a8-4c80-9601-91daf8766cf6)
+![WhatsApp Image 2025-01-20 at 18 56 27_e5ece185](https://github.com/user-attachments/assets/0a8d70ce-2217-4e15-9a8d-30dddf237ec2)
+
 
 
 
