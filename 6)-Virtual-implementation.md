@@ -42,7 +42,8 @@
 
 ### Circuit diagram.
 
-![Circuit](https://github.com/user-attachments/assets/c785f8bb-4fe0-4490-aa64-e1228bc684fe)
+![image](https://github.com/user-attachments/assets/1d3e8628-3e0b-4193-b3b2-a8e0d8d9d772)
+
 
 
 ### Flow chart.
