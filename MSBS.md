@@ -1,7 +1,6 @@
 Calculating the volume, weight of the model: 
 
 Volume of One finger = 231860.552mm^3
-Conversion into liters for easier calculation
 
 Weight= Density x Volume
 Weight= 1200 kg/m^3 x 0.231860552 liters
