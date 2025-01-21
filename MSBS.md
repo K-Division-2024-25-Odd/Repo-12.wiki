@@ -27,5 +27,5 @@ ADAPTER SIZING
 
 Power value = 2*5*0.5 = 5
 
-Based on the  power value calculations a 5V-2A adapter is suitable to run the mators.
+Based on the  power value calculations a 5V-2A adapter is suitable to run the motors.
   
