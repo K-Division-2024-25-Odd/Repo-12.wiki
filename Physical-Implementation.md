@@ -10,3 +10,6 @@ Sprint 3
 
 ![WhatsApp Image 2025-01-21 at 12 25 02_87193c45](https://github.com/user-attachments/assets/71f73ef5-5df7-4219-b378-5ece9d27c4e7)
 
+Final prototype
+
+![WhatsApp Image 2025-01-14 at 14 44 11_21318d73](https://github.com/user-attachments/assets/357f20e7-d2c8-473b-9bf6-9e9fafaf1242)
