@@ -23,5 +23,9 @@ Including Safety Factor = Torque x 1.5
 
 Therefore the motor selected is MG996 which produces a torque of 9.8 Kg cm  has current rating of 1.4 A 
 
+ADAPTER SIZING
+
+Power value =
+
 
   
