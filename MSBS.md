@@ -25,7 +25,7 @@ Therefore the motor selected is MG996 which produces a torque of 9.8 Kg cm  has 
 
 ADAPTER SIZING
 
-Power value =
+Power value = 2*5*0.5 = 5
 
-
+Based on the  power value calculations a 5V-2A adapter is suitable to run the mators.
   
