@@ -8,3 +8,5 @@ Sprint 2
 
 Sprint 3 
 
+![WhatsApp Image 2025-01-21 at 12 25 02_87193c45](https://github.com/user-attachments/assets/71f73ef5-5df7-4219-b378-5ece9d27c4e7)
+
