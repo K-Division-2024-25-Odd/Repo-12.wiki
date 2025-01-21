@@ -1,3 +1,5 @@
+MOTOR SIZING 
+
 Calculating the volume, weight of the model: 
 
 Volume of One finger = 231860.552mm^3
